@@ -1,10 +1,10 @@
 {
   "settings": {
-    "title": "PREMIUM ACCESS",
+    "title": "FOX RANK",
     "subtitle": "Copia el ID de tu dispositivo y envíaselo al administrador.",
     "admin_url": "https://wa.me/+59176787789",
     "banner_url": "https://cdn.discordapp.com/attachments/1540108189385629798/1541503415526367312/IMG-20260824-WA0023.jpg?ex=6a8dd46e&is=6a8c82ee&hm=842129edc16e2f6a5ef4efb1b7f2a590b2b7c2e393b158b1bdbb932af8582672&",
-    "maintenance": true,
+    "maintenance": false,
     "banned_devices": [
       "hacker_hwid_1",
       "spammer_hwid_2"
